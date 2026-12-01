@@ -8,15 +8,15 @@
 
 ## Arguments
 
---verbose print commands that are being run
--j N run N jobs in parallel
--j+k run as many jobs as there are CPUs + k additional ones (e.g. -j+0 for same number of jobs as CPUs)
--j 200% use twice as many jobs as there are CPU cores
---link join input lists together (instead of running every possible combination, see "Combinations of parameters)
---progress print progress of jobs
---delay X waits for X seconds before starting each job
---keep-order keep the order of the input when outputting
---dryrun simulate the run without actually running it
+- `--verbose` print commands that are being run
+- `-j N` run N jobs in parallel
+- `-j+k` run as many jobs as there are CPUs + k additional ones (e.g. -j+0 for same number of jobs as CPUs)
+- `-j 200%` use twice as many jobs as there are CPU cores
+- `--link` join input lists together (instead of running every possible combination, see "Combinations of parameters)
+- `--progress` print progress of jobs
+- `--delay X` waits for X seconds before starting another job (staggering)
+- `--keep-order` keep the order of the input when outputting
+- `--dryrun` simulate the run without actually running it
 
 ## Piping into parallel
 
